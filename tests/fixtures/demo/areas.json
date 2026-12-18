@@ -1,0 +1,6 @@
+{
+  "areas": [
+    {"area_id": "A01", "area_name": "Zone A", "network_type": "5G"},
+    {"area_id": "A02", "area_name": "Zone B", "network_type": "4G"}
+  ]
+}

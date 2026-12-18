@@ -1,0 +1,4 @@
+customer_id,plan_id,signup_date,status
+C0001,P01,2026-11-01,ACTIVE
+C0002,P02,2026-11-02,ACTIVE
+C0003,P01,2026-11-03,ACTIVE
